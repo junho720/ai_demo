@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clo.D AI-Studio: AI-Powered Lookbook Generator</title>
+    <link rel="stylesheet" href="ai3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Clo.D</a>
+                <ul class="nav-links">
+                    <li><a href="#">제품</a></li>
+                    <li><a href="#">가격</a></li>
+                    <li><a href="#">자료</a></li>
+                    <li><a href="#">회사</a></li>
+                    <li><a href="#">로그인</a></li>
+                    <li><a href="#" class="btn btn-primary">시작하기</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="brand-studio">Clo.D AI-Studio</p>
+                <h1>AI-POWERED LOOKBOOK GENERATOR</h1>
+                <p class="description">
+                    Generate your fashion lookbook images effortlessly with AI.<br>
+                    Create professional styles in just a few clicks.
+                </p>
+                <a href="#" class="btn btn-primary btn-large">Generate Lookbook</a>
+            </div>
+            <div class="hero-image-placeholder">
+                </div>
+        </div>
+    </section>
+
+    <section class="sub-hero-section">
+        <div class="container">
+            <h2 class="sub-title">Design and build with artificial intelligence</h2>
+            <p class="sub-description">
+                Seamlessly bring your fashion ideas to life with AI-driven tools.<br>
+                From concept to completion, powered by intelligence.
+            </p>
+            <div class="placeholder-large-image">
+                </div>
+        </div>
+    </section>
+
+    <section class="work-section">
+        <div class="container">
+            <p class="section-tag">OUR WORK</p>
+            <h2 class="section-title">Showcasing the future of fashion.</h2>
+            <div class="work-grid">
+                <div class="work-item"></div>
+                <div class="work-item"></div>
+                <div class="work-item"></div>
+                <div class="work-item"></div>
+                <div class="work-item"></div>
+                <div class="work-item"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Everything you need to create</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="placeholder-small-image"></div>
+                    <h3>Intelligent design assistance</h3>
+                    <p>AI가 제공하는 맞춤형 디자인 가이드로 창의성을 극대화하세요.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="placeholder-small-image"></div>
+                    <h3>Real-time collaboration</h3>
+                    <p>팀원들과 실시간으로 작업하며 디자인 피드백을 주고받으세요.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="placeholder-small-image"></div>
+                    <h3>Instant asset library</h3>
+                    <p>수천 개의 텍스처, 배경, 스타일을 즉시 이용하세요.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="section-title">Ready to begin creating</h2>
+            <a href="#" class="btn btn-primary btn-large">Start your free trial</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Clo.D AI-Studio. All rights reserved.</p>
+            </div>
+    </footer>
+
+</body>
+</html>
