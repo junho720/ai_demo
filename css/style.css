@@ -1,108 +1,161 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clo.D AI-Studio: AI-Powered Lookbook Generator</title>
-    <link rel="stylesheet" href="ai3.css">
-    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-</head>
-<body>
 
-    <header class="header">
-        <div class="container">
-            <nav class="navbar">
-                <a href="#" class="logo">Clo.D</a>
-                <ul class="nav-links">
-                    <li><a href="#">제품</a></li>
-                    <li><a href="#">가격</a></li>
-                    <li><a href="#">자료</a></li>
-                    <li><a href="#">회사</a></li>
-                    <li><a href="#">로그인</a></li>
-                    <li><a href="#" class="btn btn-primary">시작하기</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+:root{
+  --max-width:1320px;
+  --muted:#f3f3f3;
+  --accent:#111;
+  --soft:#8f8f8f;
+  --gap:28px;
+  --radius:10px;
+  --section-pad:80px;
+  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
 
-    <section class="hero-section">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <p class="brand-studio">Clo.D AI-Studio</p>
-                <h1>AI-POWERED LOOKBOOK GENERATOR</h1>
-                <p class="description">
-                    Generate your fashion lookbook images effortlessly with AI.<br>
-                    Create professional styles in just a few clicks.
-                </p>
-                <a href="#" class="btn btn-primary btn-large">Generate Lookbook</a>
-            </div>
-            <div class="hero-image-placeholder">
-                </div>
-        </div>
-    </section>
+*{box-sizing:border-box}
+html,body{height:100%;}
+body{
+  margin:0;
+  color:var(--accent);
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
 
-    <section class="sub-hero-section">
-        <div class="container">
-            <h2 class="sub-title">Design and build with artificial intelligence</h2>
-            <p class="sub-description">
-                Seamlessly bring your fashion ideas to life with AI-driven tools.<br>
-                From concept to completion, powered by intelligence.
-            </p>
-            <div class="placeholder-large-image">
-                </div>
-        </div>
-    </section>
+  /* Fullpage scrolling */
+  scroll-behavior:smooth;
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+}
 
-    <section class="work-section">
-        <div class="container">
-            <p class="section-tag">OUR WORK</p>
-            <h2 class="section-title">Showcasing the future of fashion.</h2>
-            <div class="work-grid">
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-            </div>
-        </div>
-    </section>
+/* Make each main section occupy full viewport and snap */
+main > section{
+  min-height:100vh;
+  padding:60px 36px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  scroll-snap-align:start;
+}
 
-    <section class="features-section">
-        <div class="container">
-            <h2 class="section-title">Everything you need to create</h2>
-            <div class="features-grid">
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Intelligent design assistance</h3>
-                    <p>AI가 제공하는 맞춤형 디자인 가이드로 창의성을 극대화하세요.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Real-time collaboration</h3>
-                    <p>팀원들과 실시간으로 작업하며 디자인 피드백을 주고받으세요.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Instant asset library</h3>
-                    <p>수천 개의 텍스처, 배경, 스타일을 즉시 이용하세요.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+.wrap{padding:70px 36px 50px;}
 
-    <section class="cta-section">
-        <div class="container">
-            <h2 class="section-title">Ready to begin creating</h2>
-            <a href="#" class="btn btn-primary btn-large">Start your free trial</a>
-        </div>
-    </section>
+/* Header */
+header{
+  position:fixed;left:0;right:0;top:0;z-index:50;background:rgba(255,255,255,0.85);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,0.04)
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:var(--max-width);margin:0 auto;padding:16px 36px}
+.logo{font-weight:800;letter-spacing:1px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--accent);text-decoration:none;font-weight:500}
+.auth{display:flex;gap:12px;align-items:center}
+.btn{border:1px solid #ddd;padding:10px 16px;border-radius:8px;background:#fff;font-weight:600}
+.btn.primary{background:#000;color:#fff;border-color:#000}
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Clo.D AI-Studio. All rights reserved.</p>
-            </div>
-    </footer>
+/* HERO (split into two visual sections) */
+.hero{padding-top:0px;text-align:center}
+.hero .eyebrow{color:var(--soft);font-weight:700;margin-bottom:20px;letter-spacing:1px}
+.hero .h1_wrap{background-color: #fff; padding: 5px 0;}
+.hero .h1_wrap h1{font-size:96px;line-height:0.98;margin:0 0 24px;font-weight:800; }
+.hero p.lead{max-width:920px;margin:0 auto;color:var(--soft);font-size:20px}
+.hero .ctas{margin-top:30px;display:flex;gap:30px;justify-content:center}
+.hero .btn{padding: 25px 40px; font-size: 20px;}
+.hero .wrap{position: relative;}
+.hero .title{position: absolute;  transform: translate(-50%, -50%); left: 50%; top: 50%; z-index: 99; width: 100vw;}
 
-</body>
-</html>
+/* Banner/showcase as its own full section */
+/* 배너 이미지를 화면 꽉채우기(풀-블리드)용 스타일 */
+.banner {
+  /* 섹션 전체를 화면 높이로 채움, 헤더가 fixed이면 필요 시 패딩 조정 */
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* wrap은 중앙 정렬 유지하되 내부 showacse를 풀-블리드로 만듦 */
+.banner .wrap {
+  max-width: none; /* 기존 max-width 무시 */
+  padding: 0;
+  width: 100%;
+}
+
+/* showacse를 뷰포트 너비로 확장하여 양쪽이 화면 끝까지 가게 함 */
+.showcase {
+  width: 100vw; /* 브라우저 전체 너비 */
+  height: 100vh; /* 브라우저 전체 높이 */
+  max-width: none;
+  margin-left: calc(50% - 50vw); /* 중앙 정렬된 컨테이너에서 full-bleed 만들기 트릭 */
+  margin-right: calc(50% - 50vw);
+  border-radius: 0;    /* 모서리 둥글게 필요하면 제거 */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+/* 이미지가 영역을 완전히 덮도록 */
+.showcase img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;      /* 비율 유지하면서 잘라서 꽉 채움 */
+  object-position: center;/* 이미지의 중심을 기준으로 크롭 */
+}
+
+/* Our work (also fullpage) */
+.section-title{margin-bottom:12px;text-align:center}
+.section-title h2{font-size:36px;margin:0}
+.section-title p.sub{color:var(--soft);margin:6px 0 24px}
+
+.work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;max-width:1800px;margin:0 auto}
+.work-card{background:var(--muted);height:500px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.work-card img{width: 100%; height: 100%; object-fit: cover;  object-position: center; 
+  display: block;
+  border-radius: 12px;}
+
+/* Capabilities + features — make content centered and larger */
+.cap-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1200px;margin:20px auto}
+.cap{background:#fafafa;padding:36px;border-radius:12px;text-align:center}
+.cap h3{margin:14px 0 8px;font-size:20px}
+.cap p{color:var(--soft);font-size:15px}
+.cap_img{height:300px;background:var(--muted);border-radius:8px;margin-bottom:18px}
+.cap_img img{width: 100%; height: 100%; object-fit: cover;  object-position: center; }
+
+.feature-split{max-width:1200px;margin:20px auto;display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+.video-placeholder{height:320px;background:#d8d8d8;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.video-placeholder img{width: 100%; border-radius: 10px;}
+.feature-item .icon{width:42px;height:42px;border-radius:10px;background:var(--muted);display:flex;align-items:center;justify-content:center}
+
+/* Big CTA */
+.big-cta h3{font-size:32px;margin:0 0 12px}
+.big-cta p{color:var(--soft);margin:0 0 18px}
+.big-cta .btn{padding: 20px 40px; font-size: 16px;}
+.ctas{display: flex; gap: 30px;;}
+
+.logos{display:flex;gap:18px;justify-content:center;align-items:center;margin-top:18px}
+.logos img{opacity:.75}
+
+/* Newsletter & footer condensed */
+.newsletter input[type=email]{width:420px;padding:14px;border:1px solid #e3e3e3;border-radius:8px;margin-right:8px}
+footer{border-top:1px solid #eee;padding:28px 36px;color:var(--soft);background:#fff}
+
+/* Responsive */
+@media (max-width:1400px){
+  :root{--max-width:980px}
+  .hero h1{font-size:64px}
+  .showcase .placeholder{width:72%;height:68%}
+  .work-card{height:240px}
+  .feature-split{grid-template-columns:1fr}
+}
+@media (max-width:800px){
+  .header-inner{padding:12px}
+  .hero h1{font-size:42px}
+  .showcase{height:56vh}
+  .work-grid{grid-template-columns:1fr}
+  nav{display:none}
+  .newsletter input[type=email]{width:100%;margin-bottom:8px}
+  main > section{padding:40px 18px}
+}

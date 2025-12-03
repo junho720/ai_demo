@@ -1,108 +1,351 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clo.D AI-Studio: AI-Powered Lookbook Generator</title>
-    <link rel="stylesheet" href="ai3.css">
-    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Visual Studio — Fullpage Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-    <header class="header">
-        <div class="container">
-            <nav class="navbar">
-                <a href="#" class="logo">Clo.D</a>
-                <ul class="nav-links">
-                    <li><a href="#">제품</a></li>
-                    <li><a href="#">가격</a></li>
-                    <li><a href="#">자료</a></li>
-                    <li><a href="#">회사</a></li>
-                    <li><a href="#">로그인</a></li>
-                    <li><a href="#" class="btn btn-primary">시작하기</a></li>
-                </ul>
-            </nav>
+  <header>
+    <div class="header-inner">
+      <div class="logo">Logo</div>
+      <nav>
+        <div class="nav-left">
+          <a href="#product">Product</a>
+          <a href="#work">Our work</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#blog">Blog</a>
         </div>
-    </header>
+      </nav>
+      <div class="auth">
+        <button class="btn">Sign up</button>
+        <button class="btn">Login</button>
+      </div>
+    </div>
+  </header>
 
-    <section class="hero-section">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <p class="brand-studio">Clo.D AI-Studio</p>
-                <h1>AI-POWERED LOOKBOOK GENERATOR</h1>
-                <p class="description">
-                    Generate your fashion lookbook images effortlessly with AI.<br>
-                    Create professional styles in just a few clicks.
-                </p>
-                <a href="#" class="btn btn-primary btn-large">Generate Lookbook</a>
+  <main>
+    <!-- HERO - split into textual hero and visual banner as separate sections -->
+    <section class="hero" id="hero">
+      <div class="wrap">
+        <div class="title">
+          <div class="h1_wrap">
+            <h1>Design and build<br/>with artificial<br/>intelligence</h1>
+
+          </div>
+          <div class="ctas">
+            <button class="btn primary">Start</button>
+            <button class="btn">Learn</button>
+          </div>
+        </div>
+        
+
+      <div class="showcase">
+        <img src="images/banner.jpg">
+      </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Our work</h2>
+          <p class="sub">See what's possible when AI meets human creativity</p>
+        </div>
+        <div class="work-grid">
+          <div class="work-card">
+            <img src="images/model1.avif">
+          </div>
+          <div class="work-card">
+            <img src="images/model2.avif">
+          </div>
+          <div class="work-card">
+            <img src="images/model3.avif">
+          </div>
+          <div class="work-card">
+            <img src="images/model4.avif">
+          </div>
+          <div class="work-card">
+            <img src="images/model5.avif">
+          </div>
+          <div class="work-card">
+            <img src="images/model6.avif">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="capabilities">
+      <div class="wrap">
+        <div style="text-align:center;margin-bottom:18px">
+          <h2>Everything you need to create</h2>
+          <p style="color:var(--soft)">AI Visual Studio gives you the tools to bring your vision to life. No experience required.</p>
+        </div>
+
+        <div class="cap-row">
+          <div class="cap">
+            <div class="cap_img">
+            <img src="images/create1.jpg"></div>
+            <h3>Intelligent design generation</h3>
+            <p>Let AI handle the heavy lifting so you focus on what matters most.</p>
+          </div>
+          <div class="cap">
+            <div class="cap_img"><img src="images/create2.jpg"></div>
+            <h3>Real-time collaboration</h3>
+            <p>Work together seamlessly with your team across any distance.</p>
+          </div>
+          <div class="cap">
+            <div class="cap_img"><img src="images/create3.jpg"></div>
+            <h3>Instant asset library</h3>
+            <p>Access thousands of professional assets ready to use in your projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="feature-split">
+          <div>
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="icon">↑</div>
+                <div>
+                  <h4>Upload your concept</h4>
+                  <p>Share your ideas, sketches, or reference. AI Visual Studio understands what you're after.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="icon">🤖</div>
+                <div>
+                  <h4>Let AI refine</h4>
+                  <p>Watch as artificial intelligence generates variations and polishes your designs instantly.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="icon">⇪</div>
+                <div>
+                  <h4>Export and share</h4>
+                  <p>Download your final work or collaborate with teammates in real time together.</p>
+                </div>
+              </div>
             </div>
-            <div class="hero-image-placeholder">
-                </div>
-        </div>
-    </section>
-
-    <section class="sub-hero-section">
-        <div class="container">
-            <h2 class="sub-title">Design and build with artificial intelligence</h2>
-            <p class="sub-description">
-                Seamlessly bring your fashion ideas to life with AI-driven tools.<br>
-                From concept to completion, powered by intelligence.
-            </p>
-            <div class="placeholder-large-image">
-                </div>
-        </div>
-    </section>
-
-    <section class="work-section">
-        <div class="container">
-            <p class="section-tag">OUR WORK</p>
-            <h2 class="section-title">Showcasing the future of fashion.</h2>
-            <div class="work-grid">
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
-                <div class="work-item"></div>
+          </div>
+          <div>
+            <div class="video-placeholder">
+              <img src="images/video.png">
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section class="features-section">
-        <div class="container">
-            <h2 class="section-title">Everything you need to create</h2>
-            <div class="features-grid">
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Intelligent design assistance</h3>
-                    <p>AI가 제공하는 맞춤형 디자인 가이드로 창의성을 극대화하세요.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Real-time collaboration</h3>
-                    <p>팀원들과 실시간으로 작업하며 디자인 피드백을 주고받으세요.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="placeholder-small-image"></div>
-                    <h3>Instant asset library</h3>
-                    <p>수천 개의 텍스처, 배경, 스타일을 즉시 이용하세요.</p>
-                </div>
-            </div>
+    <section class="big-cta">
+      <div class="wrap" style="text-align:center">
+        <h3>Ready to begin creating</h3>
+        <p>Join thousands of creators who’ve already transformed their process. Start building today with AI Visual Studio.</p>
+        <div class="ctas" style="justify-content:center;margin-top:18px">
+          <button class="btn primary">Start</button>
+          <button class="btn">Learn</button>
         </div>
+
+        <div class="logos">
+          <img src="images/Logos.png" alt="logo" />
+        </div>
+      </div>
     </section>
 
-    <section class="cta-section">
-        <div class="container">
-            <h2 class="section-title">Ready to begin creating</h2>
-            <a href="#" class="btn btn-primary btn-large">Start your free trial</a>
+    <section class="newsletter">
+      <div class="wrap" style="text-align:center">
+        <h3>Stay informed on what's new</h3>
+        <p style="color:var(--soft)">Get tips, updates, and stories from the AI Visual Studio community delivered to your inbox.</p>
+        <div style="margin-top:18px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
+          <input type="email" placeholder="Enter your email" />
+          <button class="btn">Subscribe</button>
         </div>
+      </div>
     </section>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Clo.D AI-Studio. All rights reserved.</p>
-            </div>
-    </footer>
+  </main>
 
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid" style="display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <div style="font-weight:700;margin-bottom:8px">Product</div>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Resources</a>
+        </div>
+        <div>
+          <div style="font-weight:700;margin-bottom:8px">Company</div>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Support</a>
+        </div>
+        <div>
+          <div style="font-weight:700;margin-bottom:8px">Legal</div>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+        <div>
+          <div style="font-weight:700;margin-bottom:8px">News</div>
+          <a href="#">Get the latest</a>
+          <a href="#">Press</a>
+        </div>
+      </div>
+
+      <p style="text-align:center;margin-top:18px;color:var(--soft);font-size:13px">© 2024 AI Visual Studio. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
+
+<!-- 풀페이지 JS: section 단위 스크롤 -->
+<!-- 풀페이지 JS: section 단위 스크롤 -->
+<script>
+    (function(){
+      const ANIM_LOCK_TIME = 900; // 섹션 전환 동안 잠금(ms) — CSS 애니메이션보다 약간 여유있게
+      const sections = Array.from(document.querySelectorAll('main > section'));
+      if(!sections.length) return;
+    
+      let currentIndex = sections.findIndex(s => {
+        // 현재 뷰포트에 닿아 있는 섹션을 찾는다 (대략)
+        const r = s.getBoundingClientRect();
+        return r.top <= window.innerHeight/2 && r.bottom >= window.innerHeight/2;
+      });
+      if(currentIndex < 0) currentIndex = 0;
+    
+      let isLocked = false;
+      let touchStartY = null;
+      let touchDeltaY = 0;
+    
+      // 안전한 스크롤 함수
+      function scrollToIndex(index){
+        if(index < 0) index = 0;
+        if(index >= sections.length) index = sections.length - 1;
+        if(index === currentIndex) return;
+    
+        isLocked = true;
+        currentIndex = index;
+        sections[currentIndex].scrollIntoView({behavior: 'smooth', block: 'start'});
+        // 잠시 잠금 유지
+        setTimeout(()=> { isLocked = false; }, ANIM_LOCK_TIME);
+      }
+    
+      // 휠 이벤트 처리 (델타Y에 따라 위/아래)
+      function onWheel(e){
+        if(isLocked) return;
+        // shift 누르면 기본 스크롤 허용
+        if(e.shiftKey) return;
+        const delta = e.deltaY;
+        if(Math.abs(delta) < 10) return;
+        if(delta > 0) {
+          scrollToIndex(currentIndex + 1);
+        } else {
+          scrollToIndex(currentIndex - 1);
+        }
+        e.preventDefault();
+      }
+    
+      // 키보드 방향키 처리
+      function onKeydown(e){
+        if(isLocked) return;
+        const tag = document.activeElement.tagName.toLowerCase();
+        // 입력 필드에 포커스 있을 때는 기본 동작 허용
+        if(tag === 'input' || tag === 'textarea' || document.activeElement.isContentEditable) return;
+    
+        if(e.key === 'ArrowDown' || e.key === 'PageDown') {
+          e.preventDefault();
+          scrollToIndex(currentIndex + 1);
+        } else if(e.key === 'ArrowUp' || e.key === 'PageUp') {
+          e.preventDefault();
+          scrollToIndex(currentIndex - 1);
+        } else if(e.key === 'Home') {
+          e.preventDefault();
+          scrollToIndex(0);
+        } else if(e.key === 'End') {
+          e.preventDefault();
+          scrollToIndex(sections.length - 1);
+        }
+      }
+    
+      // 터치 스와이프: 시작 지점 저장 -> 종료 시 delta로 판단
+      function onTouchStart(e){
+        if(e.touches && e.touches.length === 1) {
+          touchStartY = e.touches[0].clientY;
+          touchDeltaY = 0;
+        } else {
+          touchStartY = null;
+        }
+      }
+      function onTouchMove(e){
+        if(!touchStartY) return;
+        touchDeltaY = e.touches[0].clientY - touchStartY;
+      }
+      function onTouchEnd(e){
+        if(isLocked || touchStartY === null) { touchStartY = null; touchDeltaY = 0; return; }
+        const THRESHOLD = 60; // 스와이프 최소 거리(px)
+        if(touchDeltaY > THRESHOLD) {
+          scrollToIndex(currentIndex - 1);
+        } else if(touchDeltaY < -THRESHOLD) {
+          scrollToIndex(currentIndex + 1);
+        }
+        touchStartY = null;
+        touchDeltaY = 0;
+      }
+    
+      // 리사이즈/스크롤(수동 스크롤 시 currentIndex 보정)
+      let scrollTimeout = null;
+      function onScroll(){
+        // 사용자가 마우스로 드래그하거나 스크롤바로 이동했다면 currentIndex 보정
+        if(scrollTimeout) clearTimeout(scrollTimeout);
+        scrollTimeout = setTimeout(()=> {
+          const mid = window.innerHeight / 2;
+          const idx = sections.findIndex(s => {
+            const r = s.getBoundingClientRect();
+            return r.top <= mid && r.bottom >= mid;
+          });
+          if(idx >= 0) currentIndex = idx;
+        }, 120);
+      }
+    
+      // 이벤트 연결 (passive 옵션 false로 wheel preventDefault 가능)
+      window.addEventListener('wheel', onWheel, {passive:false});
+      window.addEventListener('keydown', onKeydown);
+      window.addEventListener('touchstart', onTouchStart, {passive:true});
+      window.addEventListener('touchmove', onTouchMove, {passive:true});
+      window.addEventListener('touchend', onTouchEnd, {passive:true});
+      window.addEventListener('scroll', onScroll, {passive:true});
+      window.addEventListener('resize', onScroll);
+    
+      // 초기 위치 정렬 (로딩 시 hash가 있으면 해당 섹션으로)
+      window.addEventListener('load', ()=> {
+        // 만약 URL 해시(#section-id)가 있으면 해당 섹션으로 스크롤
+        const hash = window.location.hash;
+        if(hash) {
+          const el = document.querySelector(hash);
+          if(el && sections.includes(el)) {
+            const idx = sections.indexOf(el);
+            currentIndex = idx;
+            // 바로 이동 (부드럽게)
+            setTimeout(() => el.scrollIntoView({behavior:'smooth'}), 120);
+          }
+        } else {
+          // 기본: 첫 섹션 보정
+          sections[0].scrollIntoView({behavior:'instant' in document.documentElement.style ? 'instant' : 'auto', block:'start'});
+        }
+      });
+    
+      // (선택) 페이지 하단에 현재 인덱스 표시 - 개발용
+      // const debug = document.createElement('div');
+      // debug.style.position='fixed'; debug.style.right='12px'; debug.style.bottom='12px'; debug.style.background='rgba(0,0,0,0.6)'; debug.style.color='#fff'; debug.style.padding='6px 8px'; debug.style.borderRadius='6px';
+      // document.body.appendChild(debug);
+      // setInterval(()=> debug.textContent = currentIndex + ' / ' + sections.length, 200);
+    
+    })();
+    </script>
 </html>
